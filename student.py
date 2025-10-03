@@ -1,2 +1,2 @@
-name = "Maxim"
-print (f"My name {name}")
+name = "Hello world!"
+print (name)
